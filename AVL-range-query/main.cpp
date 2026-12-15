@@ -1,7 +1,6 @@
-//wrote this out in pt1 first on accident, re-typed out here
 #include <iostream>
 #include <fstream>
-#include <string> // these 3 copy pasted from pt 1
+#include <string> 
 #include <algorithm>
 using namespace std;
 struct Node {
