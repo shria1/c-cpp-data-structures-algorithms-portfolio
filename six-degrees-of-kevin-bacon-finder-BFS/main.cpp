@@ -10,12 +10,6 @@
 using namespace std;
 unordered_map<string, vector<pair<string,string>>> adj;
 
-/*string format_name(const string &s) {
-	string result = s;
-	replace(result.begin(), result.end(), '_', ' ');
-	return result;
-}
-*/
 void build_graph() {
 	ifstream file("cleaned_movielist.txt");
 	string line;
